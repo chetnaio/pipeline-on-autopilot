@@ -1,0 +1,16 @@
+{
+  "name": "gtm-engineering-skills",
+  "version": "0.4.0",
+  "description": "GTM Engineering Skills by Chetna Sharma: Signal-based outbound, DMs, tracking, attribution and the stack that moves leads.",
+  "author": {
+    "name": "Chetna Sharma"
+  },
+  "homepage": "https://github.com/pengirlchetna/gtm-engineering-skills",
+  "keywords": [
+    "marketing",
+    "agent-skills",
+    "runable",
+    "gtm",
+    "engineering"
+  ]
+}

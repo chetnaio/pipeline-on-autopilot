@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use these skills, please cite them as below."
+title: "GTM Engineering Skills"
+abstract: "Open-source agent skills for GTM engineering: signal-based lead lists, cold email and DM outreach systems, tracking plans, attribution reconciliation and GTM stack audits."
+authors:
+  - family-names: Sharma
+    given-names: Chetna
+    alias: pengirlchetna
+repository-code: "https://github.com/pengirlchetna/gtm-engineering-skills"
+license: MIT
+version: 0.1.0
+date-released: 2026-12-12
+keywords: [GTM engineering, GTM engineer, signal-based outbound, cold email, attribution, agent skills]
