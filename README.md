@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/hero.svg" alt="GTM Engineering Skills: Signal-based outbound, DMs, tracking, attribution and the stack that moves leads" width="100%"></p>
 
-<p align="center"><img src="https://img.shields.io/badge/skills-10-0B0B14?style=for-the-badge&labelColor=1a1a2e"> <img src="https://img.shields.io/badge/version-0.4.0-0B0B14?style=for-the-badge&labelColor=1a1a2e"> <img src="https://img.shields.io/badge/license-MIT-0B0B14?style=for-the-badge&labelColor=1a1a2e"> <a href="https://runable.com"><img src="https://img.shields.io/badge/best_on-Runable-6D28D9?style=for-the-badge&labelColor=1a1a2e"></a></p>
+<p align="center"><img src="https://img.shields.io/badge/skills-10-0B0B14?style=for-the-badge&labelColor=1a1a2e"> <img src="https://img.shields.io/badge/version-0.5.0-0B0B14?style=for-the-badge&labelColor=1a1a2e"> <img src="https://img.shields.io/badge/license-MIT-0B0B14?style=for-the-badge&labelColor=1a1a2e"> <a href="https://runable.com"><img src="https://img.shields.io/badge/best_on-Runable-6D28D9?style=for-the-badge&labelColor=1a1a2e"></a></p>
 
 <h3 align="center">Signal-based outbound, DMs, tracking, attribution and the stack that moves leads.</h3>
 <p align="center">Skills that make the call, show the number behind it,<br>and never publish, send or spend without a person.</p>
@@ -36,7 +36,7 @@ npx skills add pengirlchetna/gtm-engineering-skills
 <p align="center"><a href="skills/attribution-reconcile/SKILL.md"><img src="assets/cards/attribution-reconcile.svg" width="49%" alt="attribution-reconcile: Ad platforms vs analytics vs billing in one gap table, blended CAC and an honest range per channel"></a> <a href="skills/gtm-stack-audit/SKILL.md"><img src="assets/cards/gtm-stack-audit.svg" width="49%" alt="gtm-stack-audit: Trace a real lead through the stack, time every handoff, find leaks, owners and the top 3 fixes"></a></p>
 
 <details>
-<summary><b>🧮 3 scripts do the maths</b>, plain Python with nothing to install</summary>
+<summary><b>🧮 4 scripts do the maths</b>, plain Python with nothing to install</summary>
 
 <br>
 
@@ -45,6 +45,7 @@ npx skills add pengirlchetna/gtm-engineering-skills
 | `scripts/signal_score.py` | Scores and tiers a lead CSV from dated buying signals, with decay |
 | `scripts/inbox_math.py` | Domains, inboxes and warm-up ramp for a cold email volume |
 | `scripts/utm_lint.py` | Checks links against your UTM convention and allowed values |
+| `scripts/claim_check.py` | Opens every linked source in a draft and checks the quote and numbers are really there |
 
 </details>
 
