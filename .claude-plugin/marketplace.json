@@ -1,15 +1,15 @@
 {
-  "name": "gtm-engineering-skills",
+  "name": "pipeline-on-autopilot",
   "owner": {
     "name": "Chetna Sharma"
   },
-  "description": "GTM Engineering Skills by Chetna Sharma: Signal-based outbound, DMs, tracking, attribution and the stack that moves leads.",
+  "description": "Pipeline on Autopilot by Chetna Sharma: Signal-based outbound, DMs, tracking, attribution and the stack that moves leads.",
   "plugins": [
     {
-      "name": "gtm-engineering-skills",
+      "name": "pipeline-on-autopilot",
       "source": "./",
-      "description": "GTM Engineering Skills by Chetna Sharma: Signal-based outbound, DMs, tracking, attribution and the stack that moves leads.",
-      "version": "0.5.2",
+      "description": "Pipeline on Autopilot by Chetna Sharma: Signal-based outbound, DMs, tracking, attribution and the stack that moves leads.",
+      "version": "0.5.3",
       "keywords": [
         "marketing",
         "agent-skills",

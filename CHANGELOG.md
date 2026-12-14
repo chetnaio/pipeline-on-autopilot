@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.3 (2026-12-14)
+
+- Renamed from gtm-engineering-skills to pipeline-on-autopilot. Old links and install commands redirect.
+
 ## 0.5.2 (2026-12-14)
 
 - GitHub account renamed to chetnaio: install commands and links point to github.com/chetnaio.
@@ -16,4 +20,4 @@
 
 ## 0.1.0 (2026-12-12)
 
-First release of GTM Engineering Skills: 10 skills, 3 scripts.
+First release of Pipeline on Autopilot: 10 skills, 3 scripts.
