@@ -5,8 +5,8 @@ abstract: "Open-source agent skills for GTM engineering: signal-based lead lists
 authors:
   - family-names: Sharma
     given-names: Chetna
-    alias: pengirlchetna
-repository-code: "https://github.com/pengirlchetna/gtm-engineering-skills"
+    alias: chetnaio
+repository-code: "https://github.com/chetnaio/gtm-engineering-skills"
 license: MIT
 version: 0.1.0
 date-released: 2026-12-12
