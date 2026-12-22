@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.4 (2026-12-22)
+
+- Ground rules: check Pennsylvania’s AI-ad disclosure rule before shipping synthetic creative.
+
 ## 0.5.3 (2026-12-14)
 
 - Renamed from gtm-engineering-skills to pipeline-on-autopilot. Old links and install commands redirect.

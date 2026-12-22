@@ -8,6 +8,6 @@ authors:
     alias: chetnaio
 repository-code: "https://github.com/chetnaio/pipeline-on-autopilot"
 license: MIT
-version: "0.5.3"
+version: "0.5.4"
 date-released: 2026-12-12
 keywords: [GTM engineering, GTM engineer, signal-based outbound, cold email, attribution, agent skills]
